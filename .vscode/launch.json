@@ -1,0 +1,100 @@
+{
+    // 使用 IntelliSense 了解相关属性。 
+    // 悬停以查看现有属性的描述。
+    // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug simple_publisher",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/my_robot_app/simple_publisher",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [
+                {
+                    "name": "AMENT_PREFIX_PATH",
+                    "value": "${workspaceFolder}/install/my_robot_app:/opt/ros/jazzy"
+                },
+                {
+                    "name": "LD_LIBRARY_PATH",
+                    "value": "${workspaceFolder}/install/my_robot_app/lib:/opt/ros/jazzy/lib"
+                },
+                {
+                    "name": "PATH",
+                    "value": "/opt/ros/jazzy/bin:${env:PATH}"
+                },
+                {
+                    "name": "ROS_DISTRO",
+                    "value": "jazzy"
+                },
+                {
+                    "name": "ROS_VERSION",
+                    "value": "2"
+                },
+                {
+                    "name": "ROS_PYTHON_VERSION",
+                    "value": "3"
+                }
+            ],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "preLaunchTask": "colcon build",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ]
+        },
+        {
+            "name": "Debug simple_subscriber",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/my_robot_app/simple_subscriber",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [
+                {
+                    "name": "AMENT_PREFIX_PATH",
+                    "value": "${workspaceFolder}/install/my_robot_app:/opt/ros/jazzy"
+                },
+                {
+                    "name": "LD_LIBRARY_PATH",
+                    "value": "${workspaceFolder}/install/my_robot_app/lib:/opt/ros/jazzy/lib"
+                },
+                {
+                    "name": "PATH",
+                    "value": "/opt/ros/jazzy/bin:${env:PATH}"
+                },
+                {
+                    "name": "ROS_DISTRO",
+                    "value": "jazzy"
+                },
+                {
+                    "name": "ROS_VERSION",
+                    "value": "2"
+                },
+                {
+                    "name": "ROS_PYTHON_VERSION",
+                    "value": "3"
+                }
+            ],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "preLaunchTask": "colcon build",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ]
+        }
+    ]
+}

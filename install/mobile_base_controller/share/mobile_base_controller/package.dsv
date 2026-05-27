@@ -1,0 +1,5 @@
+source;share/mobile_base_controller/local_setup.bash
+source;share/mobile_base_controller/local_setup.dsv
+source;share/mobile_base_controller/local_setup.ps1
+source;share/mobile_base_controller/local_setup.sh
+source;share/mobile_base_controller/local_setup.zsh

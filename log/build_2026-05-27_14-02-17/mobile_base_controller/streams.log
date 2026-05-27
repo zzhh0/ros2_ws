@@ -1,0 +1,44 @@
+[0.011s] Invoking command in '/home/zh/work_zh/ros2_ws/build/mobile_base_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/zh/work_zh/ros2_ws/src/mobile_base_controller -DCMAKE_INSTALL_PREFIX=/home/zh/work_zh/ros2_ws/install/mobile_base_controller
+[0.185s] -- The C compiler identification is GNU 13.3.0
+[0.277s] -- The CXX compiler identification is GNU 13.3.0
+[0.288s] -- Detecting C compiler ABI info
+[0.381s] -- Detecting C compiler ABI info - done
+[0.387s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.387s] -- Detecting C compile features
+[0.388s] -- Detecting C compile features - done
+[0.395s] -- Detecting CXX compiler ABI info
+[0.489s] -- Detecting CXX compiler ABI info - done
+[0.496s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.496s] -- Detecting CXX compile features
+[0.496s] -- Detecting CXX compile features - done
+[0.505s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.607s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.703s] -- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.792s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.806s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.830s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.861s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.936s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.938s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.992s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.003s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.016s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.073s] [31mCMake Error at CMakeLists.txt:11 (find_package):
+[1.073s]   By not providing "Findstd_msgsls.cmake" in CMAKE_MODULE_PATH this project
+[1.073s]   has asked CMake to find a package configuration file provided by
+[1.073s]   "std_msgsls", but CMake did not find one.
+[1.073s] 
+[1.073s]   Could not find a package configuration file provided by "std_msgsls" with
+[1.073s]   any of the following names:
+[1.073s] 
+[1.073s]     std_msgslsConfig.cmake
+[1.073s]     std_msgsls-config.cmake
+[1.073s] 
+[1.073s]   Add the installation prefix of "std_msgsls" to CMAKE_PREFIX_PATH or set
+[1.073s]   "std_msgsls_DIR" to a directory containing one of the above files.  If
+[1.074s]   "std_msgsls" provides a separate development package or SDK, be sure it has
+[1.074s]   been installed.
+[1.074s] 
+[1.074s] [0m
+[1.074s] -- Configuring incomplete, errors occurred!
+[1.080s] Invoked command in '/home/zh/work_zh/ros2_ws/build/mobile_base_controller' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/zh/work_zh/ros2_ws/src/mobile_base_controller -DCMAKE_INSTALL_PREFIX=/home/zh/work_zh/ros2_ws/install/mobile_base_controller

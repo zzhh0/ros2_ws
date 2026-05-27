@@ -1,0 +1,2 @@
+source;share/mobile_base_controller/environment/ament_prefix_path.sh
+source;share/mobile_base_controller/environment/path.sh

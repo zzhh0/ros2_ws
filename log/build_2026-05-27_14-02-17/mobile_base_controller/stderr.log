@@ -1,0 +1,17 @@
+[31mCMake Error at CMakeLists.txt:11 (find_package):
+  By not providing "Findstd_msgsls.cmake" in CMAKE_MODULE_PATH this project
+  has asked CMake to find a package configuration file provided by
+  "std_msgsls", but CMake did not find one.
+
+  Could not find a package configuration file provided by "std_msgsls" with
+  any of the following names:
+
+    std_msgslsConfig.cmake
+    std_msgsls-config.cmake
+
+  Add the installation prefix of "std_msgsls" to CMAKE_PREFIX_PATH or set
+  "std_msgsls_DIR" to a directory containing one of the above files.  If
+  "std_msgsls" provides a separate development package or SDK, be sure it has
+  been installed.
+
+[0m

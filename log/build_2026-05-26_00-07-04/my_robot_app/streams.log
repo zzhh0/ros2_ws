@@ -1,0 +1,24 @@
+[0.008s] Invoking command in '/home/zh/work_zh/ros2_ws/build/my_robot_app': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zh/work_zh/ros2_ws/build/my_robot_app -- -j5 -l5
+[0.046s] [ 50%] Built target simple_publisher
+[0.046s] [100%] Built target simple_subscriber
+[0.053s] Invoked command in '/home/zh/work_zh/ros2_ws/build/my_robot_app' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/zh/work_zh/ros2_ws/build/my_robot_app -- -j5 -l5
+[0.062s] Invoking command in '/home/zh/work_zh/ros2_ws/build/my_robot_app': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zh/work_zh/ros2_ws/build/my_robot_app
+[0.065s] -- Install configuration: "Debug"
+[0.065s] -- Up-to-date: /home/zh/work_zh/ros2_ws/install/my_robot_app/lib/my_robot_app/simple_publisher
+[0.065s] -- Up-to-date: /home/zh/work_zh/ros2_ws/install/my_robot_app/lib/my_robot_app/simple_subscriber
+[0.065s] -- Up-to-date: /home/zh/work_zh/ros2_ws/install/my_robot_app/share/ament_index/resource_index/package_run_dependencies/my_robot_app
+[0.065s] -- Up-to-date: /home/zh/work_zh/ros2_ws/install/my_robot_app/share/ament_index/resource_index/parent_prefix_path/my_robot_app
+[0.066s] -- Up-to-date: /home/zh/work_zh/ros2_ws/install/my_robot_app/share/my_robot_app/environment/ament_prefix_path.sh
+[0.066s] -- Up-to-date: /home/zh/work_zh/ros2_ws/install/my_robot_app/share/my_robot_app/environment/ament_prefix_path.dsv
+[0.066s] -- Up-to-date: /home/zh/work_zh/ros2_ws/install/my_robot_app/share/my_robot_app/environment/path.sh
+[0.066s] -- Up-to-date: /home/zh/work_zh/ros2_ws/install/my_robot_app/share/my_robot_app/environment/path.dsv
+[0.066s] -- Up-to-date: /home/zh/work_zh/ros2_ws/install/my_robot_app/share/my_robot_app/local_setup.bash
+[0.066s] -- Up-to-date: /home/zh/work_zh/ros2_ws/install/my_robot_app/share/my_robot_app/local_setup.sh
+[0.066s] -- Up-to-date: /home/zh/work_zh/ros2_ws/install/my_robot_app/share/my_robot_app/local_setup.zsh
+[0.066s] -- Up-to-date: /home/zh/work_zh/ros2_ws/install/my_robot_app/share/my_robot_app/local_setup.dsv
+[0.066s] -- Installing: /home/zh/work_zh/ros2_ws/install/my_robot_app/share/my_robot_app/package.dsv
+[0.066s] -- Up-to-date: /home/zh/work_zh/ros2_ws/install/my_robot_app/share/ament_index/resource_index/packages/my_robot_app
+[0.066s] -- Up-to-date: /home/zh/work_zh/ros2_ws/install/my_robot_app/share/my_robot_app/cmake/my_robot_appConfig.cmake
+[0.066s] -- Up-to-date: /home/zh/work_zh/ros2_ws/install/my_robot_app/share/my_robot_app/cmake/my_robot_appConfig-version.cmake
+[0.067s] -- Up-to-date: /home/zh/work_zh/ros2_ws/install/my_robot_app/share/my_robot_app/package.xml
+[0.068s] Invoked command in '/home/zh/work_zh/ros2_ws/build/my_robot_app' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/zh/work_zh/ros2_ws/build/my_robot_app
