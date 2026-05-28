@@ -3,3 +3,6 @@ build
 install
 .vscode
 .cache
+.agents
+.claude
+skills-lock.json
