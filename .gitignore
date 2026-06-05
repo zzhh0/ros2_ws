@@ -1,6 +1,7 @@
 log
 build
 install
+bags
 .vscode
 .cache
 .agents

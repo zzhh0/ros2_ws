@@ -11,9 +11,11 @@ find_package(rclcpp REQUIRED)
 find_package(std_msgs REQUIRED)
 find_package(geometry_msgs REQUIRED)
 find_package(sensor_msgs REQUIRED)
+find_package(nav_msgs REQUIRED)
+find_package(tf2_ros REQUIRED)
 
 add_executable(mobile_base_controller_node src/mobile_base_controller_node.cpp)
-ament_target_dependencies(mobile_base_controller_node rclcpp std_msgs geometry_msgs sensor_msgs)
+ament_target_dependencies(mobile_base_controller_node rclcpp std_msgs geometry_msgs sensor_msgs nav_msgs tf2_ros)
 
 install(TARGETS
   mobile_base_controller_node
