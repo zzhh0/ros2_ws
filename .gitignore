@@ -7,3 +7,5 @@ bags
 .agents
 .claude
 skills-lock.json
+src/mobile_base_bringup/launch/__pycache__
+ros2_control迁移改造计划.md
